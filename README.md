@@ -72,6 +72,7 @@ Each question is organized by its LeetCode problem folder. This repository track
 |  |
 | ------- |
 | [2409-count-days-spent-together](https://github.com/AarushiDaksh/LeetCode-DSA-Sync-Java/tree/master/2409-count-days-spent-together) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AarushiDaksh/LeetCode-DSA-Sync-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AarushiDaksh/LeetCode-DSA-Sync-Java/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/AarushiDaksh/LeetCode-DSA-Sync-Java/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Math
@@ -103,4 +104,9 @@ Each question is organized by its LeetCode problem folder. This repository track
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/AarushiDaksh/LeetCode-DSA-Sync-Java/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AarushiDaksh/LeetCode-DSA-Sync-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AarushiDaksh/LeetCode-DSA-Sync-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
